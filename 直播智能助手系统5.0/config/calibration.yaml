@@ -1,0 +1,64 @@
+# 屏幕校准配置
+screen:
+  region:
+    x: 0
+    y: 0
+    width: 1920
+    height: 1080
+    full_screen: false
+  
+  capture:
+    method: "pyautogui"
+    fps: 10
+    show_cursor: false
+  
+  display:
+    show_fps: true
+    show_region: true
+
+# 商品识别校准
+product_recognition:
+  calibration:
+    enabled: true
+    min_confidence: 0.7
+    max_confidence: 0.95
+    
+  # 摄像头校准
+  camera:
+    brightness: 0
+    contrast: 0
+    saturation: 0
+    exposure: -1  # 自动曝光
+
+# 语音校准
+voice_recognition:
+  calibration:
+    enabled: true
+    test_phrases:
+      - "添加商品"
+      - "识别商品"
+      - "拍照"
+      - "停止"
+    
+  audio:
+    noise_level: 0.1
+    silence_threshold: 500
+    voice_activity_sensitivity: 0.8
+
+# 按钮位置校准
+buttons:
+  add_product:
+    x: 100
+    y: 200
+    
+  take_photo:
+    x: 200
+    y: 200
+    
+  start_recognition:
+    x: 300
+    y: 200
+    
+  stop_system:
+    x: 400
+    y: 200

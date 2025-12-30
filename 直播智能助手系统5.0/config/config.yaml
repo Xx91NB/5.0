@@ -1,0 +1,234 @@
+automation:
+  click:
+    delay: 0.1
+    retry_delay: 0.5
+    retry_times: 3
+  keyboard:
+    delay: 0.01
+    max_key_combinations: 3
+  mouse:
+    acceleration: true
+    fail_safe: true
+    speed: 0.5
+backup:
+  compress: true
+  enabled: true
+  exclude:
+  - data/temp
+  - logs
+  - outputs
+  include:
+  - config
+  - data/images_material
+  - data/learned_samples
+  interval_hours: 24
+  max_backups: 30
+integration:
+  events:
+    queue_size: 100
+    retry_times: 3
+    timeout: 5.0
+  orchestrator:
+    max_parallel_tasks: 3
+    sync_interval: 1.0
+  triggers:
+    product_detected:
+    - log
+    - save
+    - notify
+    screenshot_saved:
+    - log
+    - upload
+    voice_command:
+    - execute
+    - log
+    - notify
+  webhook:
+    enabled: false
+    events:
+    - voice_command
+    - product_detected
+    secret: ''
+    url: http://localhost:8080/webhook
+logging:
+  backup_count: 5
+  console: true
+  date_format: '%Y-%m-%d %H:%M:%S'
+  file: true
+  files:
+    error: ./logs/error.log
+    product: ./logs/product.log
+    system: ./logs/system.log
+    voice: ./logs/voice.log
+  format: '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+  level: INFO
+  max_file_size_mb: 10
+network:
+  http:
+    api_key: ''
+    enabled: false
+    host: 127.0.0.1
+    port: 8080
+  proxy:
+    enabled: false
+    http: ''
+    https: ''
+  upload:
+    api_key: ''
+    enabled: false
+    endpoint: ''
+  websocket:
+    enabled: false
+    host: 127.0.0.1
+    port: 8081
+paths:
+  config: ./config
+  data: ./data
+  logs: ./logs
+  outputs:
+    logs: ./outputs/logs
+    matches: ./outputs/matches
+    recordings: ./outputs/recordings
+    reports: ./outputs/reports
+    screenshots: ./outputs/screenshots
+  root: .
+  templates:
+    images: ./data/images_material
+    learned: ./data/learned_samples
+    voice_models: ./data/voice_models
+product_recognition:
+  camera:
+    auto_exposure: true
+    auto_focus: true
+    default_id: 0
+    fps: 30
+    resolution:
+    - 1280
+    - 720
+  detector:
+    method: orb
+    nfeatures: 1000
+    nlevels: 8
+    scale_factor: 1.2
+  matcher:
+    cross_check: true
+    norm_type: hamming
+    type: bf
+  processing:
+    adaptive_threshold: false
+    denoise: true
+    enhance_contrast: true
+    resize:
+    - 640
+    - 480
+  templates:
+    auto_update: true
+    match_ratio: 0.75
+    max_templates: 100
+    min_matches: 10
+  templates_dir: data/images_material
+screen_capture:
+  capture:
+    fps: 10
+    show_cursor: false
+    show_region: true
+  method: mss
+  monitor: 1
+  region:
+    full_screen: false
+    height: 1080
+    width: 1920
+    x: 0
+    y: 0
+system:
+  author: 智能助手团队
+  auto_save: true
+  auto_save_interval: 300
+  debug_mode: false
+  default_mode: both
+  description: 集语音识别和商品识别于一体的直播助手
+  modes:
+  - voice
+  - product
+  - both
+  - screen
+  - test
+  name: 直播智能助手系统
+  performance:
+    enable_async: true
+    frame_cache_size: 100
+    max_fps: 30
+    num_threads: 4
+  version: '5.0'
+ui:
+  display:
+    show_confidence: true
+    show_debug_info: false
+    show_detection_boxes: true
+    show_fps: true
+    show_match_points: true
+  font_size: 12
+  hotkeys:
+    help: h
+    learn: l
+    mode_both: '3'
+    mode_product: '2'
+    mode_voice: '1'
+    pause: p
+    quit: q
+    screenshot: s
+  language: zh_CN
+  theme: dark
+  window:
+    always_on_top: false
+    fullscreen: false
+    height: 720
+    resizeable: true
+    width: 1280
+update:
+  auto_download: false
+  backup_before_update: true
+  check_on_startup: true
+  source:
+    branch: main
+    repo: user/repo
+    type: github
+video:
+  videos_dir: data/videos
+voice_recognition:
+  audio:
+    channels: 1
+    chunk_size: 4096
+    device_index: null
+    format: int16
+  keywords:
+    primary:
+    - 添加商品
+    - 识别商品
+    - 什么商品
+    secondary:
+    - 拍照
+    - 截图
+    - 上架
+    - 上链接
+    - 一百八
+    system:
+    - 停止
+    - 退出
+    - 帮助
+    - 暂停
+    - 继续
+  model:
+    language: zh-CN
+    path: data/voice_models/vosk-model-small-cn-0.22
+    sample_rate: 16000
+  processing:
+    max_silence_duration: 2.0
+    noise_reduction: true
+    silence_threshold: 500
+    voice_activity_detection: true
+  recognition:
+    command_cooldown: 2.0
+    confidence_threshold: 0.5
+    max_alternatives: 3
+    sensitivity: 0.8

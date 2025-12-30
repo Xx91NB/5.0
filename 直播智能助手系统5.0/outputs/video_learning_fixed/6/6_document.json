@@ -1,0 +1,207 @@
+{
+  "video_info": {
+    "filename": "6.mp4",
+    "video_name": "6",
+    "frame_count": 418,
+    "fps": 30.0,
+    "width": 1450,
+    "height": 2560,
+    "duration": 13.933333333333334,
+    "codec": "875967080",
+    "file_size": 40044029
+  },
+  "processing_info": {
+    "processing_date": "2025-12-31 00:14:42",
+    "frames_extracted": 14,
+    "audio_extracted": true,
+    "analysis_performed": true
+  },
+  "frames": [
+    {
+      "index": 0,
+      "frame_number": 0,
+      "timestamp": 0.0,
+      "filename": "frame_000000_0.0s.jpg",
+      "size": 584252,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 1,
+      "frame_number": 30,
+      "timestamp": 1.0,
+      "filename": "frame_000001_1.0s.jpg",
+      "size": 556817,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 2,
+      "frame_number": 60,
+      "timestamp": 2.0,
+      "filename": "frame_000002_2.0s.jpg",
+      "size": 616848,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 3,
+      "frame_number": 90,
+      "timestamp": 3.0,
+      "filename": "frame_000003_3.0s.jpg",
+      "size": 661556,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 4,
+      "frame_number": 120,
+      "timestamp": 4.0,
+      "filename": "frame_000004_4.0s.jpg",
+      "size": 557825,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 5,
+      "frame_number": 150,
+      "timestamp": 5.0,
+      "filename": "frame_000005_5.0s.jpg",
+      "size": 651755,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 6,
+      "frame_number": 180,
+      "timestamp": 6.0,
+      "filename": "frame_000006_6.0s.jpg",
+      "size": 708964,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 7,
+      "frame_number": 210,
+      "timestamp": 7.0,
+      "filename": "frame_000007_7.0s.jpg",
+      "size": 722206,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 8,
+      "frame_number": 240,
+      "timestamp": 8.0,
+      "filename": "frame_000008_8.0s.jpg",
+      "size": 670032,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 9,
+      "frame_number": 270,
+      "timestamp": 9.0,
+      "filename": "frame_000009_9.0s.jpg",
+      "size": 645660,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 10,
+      "frame_number": 300,
+      "timestamp": 10.0,
+      "filename": "frame_000010_10.0s.jpg",
+      "size": 586864,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 11,
+      "frame_number": 330,
+      "timestamp": 11.0,
+      "filename": "frame_000011_11.0s.jpg",
+      "size": 647958,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 12,
+      "frame_number": 360,
+      "timestamp": 12.0,
+      "filename": "frame_000012_12.0s.jpg",
+      "size": 624783,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 13,
+      "frame_number": 390,
+      "timestamp": 13.0,
+      "filename": "frame_000013_13.0s.jpg",
+      "size": 608149,
+      "resolution": "1450x2560"
+    }
+  ],
+  "audio": {
+    "filename": "audio.wav",
+    "channels": 2,
+    "sample_width": 2,
+    "frame_rate": 44100,
+    "frames": 615636,
+    "duration": 13.96
+  },
+  "frame_analysis": {
+    "sample_frames": [
+      {
+        "frame": "frame_000005_5.0s.jpg",
+        "timestamp": 5.0,
+        "width": 1450,
+        "height": 2560,
+        "avg_brightness": 144.12243265086207,
+        "brightness_std": 43.4736220249721,
+        "file_size": 651755
+      },
+      {
+        "frame": "frame_000000_0.0s.jpg",
+        "timestamp": 0.0,
+        "width": 1450,
+        "height": 2560,
+        "avg_brightness": 125.81885075431035,
+        "brightness_std": 54.91538641415025,
+        "file_size": 584252
+      },
+      {
+        "frame": "frame_000001_1.0s.jpg",
+        "timestamp": 1.0,
+        "width": 1450,
+        "height": 2560,
+        "avg_brightness": 125.5524620150862,
+        "brightness_std": 56.24196913839839,
+        "file_size": 556817
+      },
+      {
+        "frame": "frame_000009_9.0s.jpg",
+        "timestamp": 9.0,
+        "width": 1450,
+        "height": 2560,
+        "avg_brightness": 127.20221174568965,
+        "brightness_std": 51.6453997012526,
+        "file_size": 645660
+      },
+      {
+        "frame": "frame_000013_13.0s.jpg",
+        "timestamp": 13.0,
+        "width": 1450,
+        "height": 2560,
+        "avg_brightness": 118.02994019396552,
+        "brightness_std": 58.25714553651964,
+        "file_size": 608149
+      }
+    ]
+  },
+  "audio_analysis": {
+    "duration": 13.96,
+    "channels": 2,
+    "sample_rate": 44100,
+    "max_amplitude": 0.0,
+    "mean_amplitude": 0.0,
+    "rms": 0.0,
+    "zero_crossing_rate": 0.0,
+    "note": "简单音频分析（如需更详细分析请安装librosa）"
+  },
+  "directory_structure": {
+    "video_file": "data/videos\\6.mp4",
+    "frames_directory": "outputs/video_learning_fixed\\6\\frames",
+    "audio_directory": "outputs/video_learning_fixed\\6\\audio",
+    "analysis_directory": "outputs/video_learning_fixed\\6\\analysis",
+    "documentation_file": "outputs/video_learning_fixed\\6\\6_document.json"
+  }
+}

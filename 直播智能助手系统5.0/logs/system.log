@@ -1,0 +1,169 @@
+2025-12-30 08:24:13,961 - __main__ - INFO - 系统启动 - 模式: both, 摄像头: 0
+2025-12-30 08:24:13,977 - integration.orchestrator - INFO - 系统协调器初始化 - 模式: both
+2025-12-30 08:24:14,057 - integration.orchestrator - INFO - 配置加载成功
+2025-12-30 08:24:14,073 - integration.orchestrator - ERROR - 初始化语音识别失败: 'type' object is not subscriptable
+2025-12-30 08:24:14,073 - integration.orchestrator - WARNING - 语音识别初始化失败
+2025-12-30 08:24:14,893 - core.product_recognition.detector - INFO - 使用特征检测器: orb
+2025-12-30 08:24:14,896 - core.product_recognition.detector - INFO - 使用特征匹配器: bf
+2025-12-30 08:24:14,896 - core.product_recognition.detector - INFO - 商品检测器初始化完成
+2025-12-30 08:24:14,897 - core.product_recognition.detector - INFO - 共加载 0 个商品模板
+2025-12-30 08:24:14,897 - integration.orchestrator - INFO - 加载了 0 个商品模板
+2025-12-30 08:24:15,287 - integration.orchestrator - ERROR - 无法打开摄像头
+2025-12-30 08:24:15,287 - integration.orchestrator - WARNING - 商品识别初始化失败
+2025-12-30 08:24:15,287 - __main__ - ERROR - 系统初始化失败
+2025-12-30 08:24:20,323 - __main__ - INFO - 系统启动 - 模式: voice, 摄像头: 0
+2025-12-30 08:24:20,329 - integration.orchestrator - INFO - 系统协调器初始化 - 模式: voice
+2025-12-30 08:24:20,347 - integration.orchestrator - INFO - 配置加载成功
+2025-12-30 08:24:20,350 - integration.orchestrator - ERROR - 初始化语音识别失败: 'type' object is not subscriptable
+2025-12-30 08:24:20,351 - integration.orchestrator - WARNING - 语音识别初始化失败
+2025-12-30 08:24:20,351 - __main__ - ERROR - 系统初始化失败
+2025-12-30 08:24:25,013 - __main__ - INFO - 系统启动 - 模式: product, 摄像头: 0
+2025-12-30 08:24:25,019 - integration.orchestrator - INFO - 系统协调器初始化 - 模式: product
+2025-12-30 08:24:25,038 - integration.orchestrator - INFO - 配置加载成功
+2025-12-30 08:24:25,109 - core.product_recognition.detector - INFO - 使用特征检测器: orb
+2025-12-30 08:24:25,109 - core.product_recognition.detector - INFO - 使用特征匹配器: bf
+2025-12-30 08:24:25,109 - core.product_recognition.detector - INFO - 商品检测器初始化完成
+2025-12-30 08:24:25,109 - core.product_recognition.detector - INFO - 共加载 0 个商品模板
+2025-12-30 08:24:25,110 - integration.orchestrator - INFO - 加载了 0 个商品模板
+2025-12-30 08:24:25,347 - integration.orchestrator - ERROR - 无法打开摄像头
+2025-12-30 08:24:25,348 - integration.orchestrator - WARNING - 商品识别初始化失败
+2025-12-30 08:24:25,348 - __main__ - ERROR - 系统初始化失败
+2025-12-30 08:38:53,022 - __main__ - INFO - 系统启动 - 模式: both, 摄像头: 0
+2025-12-30 08:38:53,038 - integration.orchestrator - INFO - 系统协调器初始化 - 模式: both
+2025-12-30 08:38:53,074 - integration.orchestrator - INFO - 配置加载成功
+2025-12-30 08:38:53,079 - integration.orchestrator - ERROR - 初始化语音识别失败: 'type' object is not subscriptable
+2025-12-30 08:38:53,079 - integration.orchestrator - WARNING - 语音识别初始化失败
+2025-12-30 08:38:53,148 - core.product_recognition.detector - INFO - 使用特征检测器: orb
+2025-12-30 08:38:53,149 - core.product_recognition.detector - INFO - 使用特征匹配器: bf
+2025-12-30 08:38:53,149 - core.product_recognition.detector - INFO - 商品检测器初始化完成
+2025-12-30 08:38:53,186 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\姘存澂.jpg
+2025-12-30 08:38:53,186 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\涔︽湰.jpg
+2025-12-30 08:38:53,186 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\鎵嬫満.jpg
+2025-12-30 08:38:53,186 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\鑰虫満.jpg
+2025-12-30 08:38:53,187 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\閿洏.jpg
+2025-12-30 08:38:53,188 - core.product_recognition.detector - INFO - 共加载 0 个商品模板
+2025-12-30 08:38:53,188 - integration.orchestrator - INFO - 加载了 0 个商品模板
+2025-12-30 08:38:53,439 - integration.orchestrator - ERROR - 无法打开摄像头
+2025-12-30 08:38:53,439 - integration.orchestrator - WARNING - 商品识别初始化失败
+2025-12-30 08:38:53,439 - __main__ - ERROR - 系统初始化失败
+2025-12-30 08:43:59,800 - __main__ - INFO - 系统启动 - 模式: voice, 摄像头: 0
+2025-12-30 08:43:59,806 - integration.orchestrator - INFO - 系统协调器初始化 - 模式: voice
+2025-12-30 08:43:59,825 - integration.orchestrator - INFO - 配置加载成功
+2025-12-30 08:43:59,829 - integration.orchestrator - ERROR - 初始化语音识别失败: 'type' object is not subscriptable
+2025-12-30 08:43:59,829 - integration.orchestrator - WARNING - 语音识别初始化失败
+2025-12-30 08:43:59,829 - __main__ - ERROR - 系统初始化失败
+2025-12-30 10:22:58,290 - __main__ - INFO - 系统启动 - 模式: both, 摄像头: 0
+2025-12-30 10:22:58,297 - integration.orchestrator - INFO - 系统协调器初始化 - 模式: both
+2025-12-30 10:22:58,314 - integration.orchestrator - INFO - 配置加载成功
+2025-12-30 10:22:58,317 - integration.orchestrator - ERROR - 初始化语音识别失败: 'type' object is not subscriptable
+2025-12-30 10:22:58,318 - integration.orchestrator - WARNING - 语音识别初始化失败
+2025-12-30 10:22:58,395 - core.product_recognition.detector - INFO - 使用特征检测器: orb
+2025-12-30 10:22:58,396 - core.product_recognition.detector - INFO - 使用特征匹配器: bf
+2025-12-30 10:22:58,397 - core.product_recognition.detector - INFO - 商品检测器初始化完成
+2025-12-30 10:22:58,914 - core.product_recognition.detector - INFO - 加载模板: book - 1000个特征点
+2025-12-30 10:22:59,027 - core.product_recognition.detector - INFO - 加载模板: cup - 1000个特征点
+2025-12-30 10:22:59,143 - core.product_recognition.detector - INFO - 加载模板: headphone - 1000个特征点
+2025-12-30 10:22:59,267 - core.product_recognition.detector - INFO - 加载模板: keyboard - 1000个特征点
+2025-12-30 10:22:59,392 - core.product_recognition.detector - INFO - 加载模板: phone - 1000个特征点
+2025-12-30 10:22:59,394 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\姘存澂.jpg
+2025-12-30 10:22:59,396 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\涔︽湰.jpg
+2025-12-30 10:22:59,398 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\鎵嬫満.jpg
+2025-12-30 10:22:59,400 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\鑰虫満.jpg
+2025-12-30 10:22:59,402 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\閿洏.jpg
+2025-12-30 10:22:59,402 - core.product_recognition.detector - INFO - 共加载 5 个商品模板
+2025-12-30 10:22:59,402 - integration.orchestrator - INFO - 加载了 5 个商品模板
+2025-12-30 10:22:59,610 - integration.orchestrator - ERROR - 无法打开摄像头
+2025-12-30 10:22:59,610 - integration.orchestrator - WARNING - 商品识别初始化失败
+2025-12-30 10:22:59,610 - __main__ - ERROR - 系统初始化失败
+2025-12-30 10:26:36,908 - __main__ - INFO - 系统启动 - 模式: both, 摄像头: 0
+2025-12-30 10:26:36,914 - integration.orchestrator - INFO - 系统协调器初始化 - 模式: both
+2025-12-30 10:26:36,932 - integration.orchestrator - INFO - 配置加载成功
+2025-12-30 10:26:36,934 - integration.orchestrator - ERROR - 初始化语音识别失败: 'type' object is not subscriptable
+2025-12-30 10:26:36,935 - integration.orchestrator - WARNING - 语音识别初始化失败
+2025-12-30 10:26:37,002 - core.product_recognition.detector - INFO - 使用特征检测器: orb
+2025-12-30 10:26:37,002 - core.product_recognition.detector - INFO - 使用特征匹配器: bf
+2025-12-30 10:26:37,002 - core.product_recognition.detector - INFO - 商品检测器初始化完成
+2025-12-30 10:26:37,330 - core.product_recognition.detector - INFO - 加载模板: book - 1000个特征点
+2025-12-30 10:26:37,439 - core.product_recognition.detector - INFO - 加载模板: cup - 1000个特征点
+2025-12-30 10:26:37,557 - core.product_recognition.detector - INFO - 加载模板: headphone - 1000个特征点
+2025-12-30 10:26:37,667 - core.product_recognition.detector - INFO - 加载模板: keyboard - 1000个特征点
+2025-12-30 10:26:37,774 - core.product_recognition.detector - INFO - 加载模板: phone - 1000个特征点
+2025-12-30 10:26:37,781 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\姘存澂.jpg
+2025-12-30 10:26:37,783 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\涔︽湰.jpg
+2025-12-30 10:26:37,785 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\鎵嬫満.jpg
+2025-12-30 10:26:37,787 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\鑰虫満.jpg
+2025-12-30 10:26:37,790 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\閿洏.jpg
+2025-12-30 10:26:37,791 - core.product_recognition.detector - INFO - 共加载 5 个商品模板
+2025-12-30 10:26:37,791 - integration.orchestrator - INFO - 加载了 5 个商品模板
+2025-12-30 10:26:38,015 - integration.orchestrator - ERROR - 无法打开摄像头
+2025-12-30 10:26:38,015 - integration.orchestrator - WARNING - 商品识别初始化失败
+2025-12-30 10:26:38,015 - __main__ - ERROR - 系统初始化失败
+2025-12-30 10:28:11,422 - __main__ - INFO - 系统启动 - 模式: both, 摄像头: 0
+2025-12-30 10:28:11,429 - integration.orchestrator - INFO - 系统协调器初始化 - 模式: both
+2025-12-30 10:28:11,446 - integration.orchestrator - INFO - 配置加载成功
+2025-12-30 10:28:11,449 - integration.orchestrator - ERROR - 初始化语音识别失败: 'type' object is not subscriptable
+2025-12-30 10:28:11,449 - integration.orchestrator - WARNING - 语音识别初始化失败
+2025-12-30 10:28:11,518 - core.product_recognition.detector - INFO - 使用特征检测器: orb
+2025-12-30 10:28:11,519 - core.product_recognition.detector - INFO - 使用特征匹配器: bf
+2025-12-30 10:28:11,519 - core.product_recognition.detector - INFO - 商品检测器初始化完成
+2025-12-30 10:28:11,841 - core.product_recognition.detector - INFO - 加载模板: book - 1000个特征点
+2025-12-30 10:28:11,966 - core.product_recognition.detector - INFO - 加载模板: cup - 1000个特征点
+2025-12-30 10:28:12,088 - core.product_recognition.detector - INFO - 加载模板: headphone - 1000个特征点
+2025-12-30 10:28:12,197 - core.product_recognition.detector - INFO - 加载模板: keyboard - 1000个特征点
+2025-12-30 10:28:12,305 - core.product_recognition.detector - INFO - 加载模板: phone - 1000个特征点
+2025-12-30 10:28:12,307 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\姘存澂.jpg
+2025-12-30 10:28:12,311 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\涔︽湰.jpg
+2025-12-30 10:28:12,314 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\鎵嬫満.jpg
+2025-12-30 10:28:12,316 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\鑰虫満.jpg
+2025-12-30 10:28:12,318 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\閿洏.jpg
+2025-12-30 10:28:12,318 - core.product_recognition.detector - INFO - 共加载 5 个商品模板
+2025-12-30 10:28:12,318 - integration.orchestrator - INFO - 加载了 5 个商品模板
+2025-12-30 10:28:12,527 - integration.orchestrator - ERROR - 无法打开摄像头
+2025-12-30 10:28:12,527 - integration.orchestrator - WARNING - 商品识别初始化失败
+2025-12-30 10:28:12,527 - __main__ - ERROR - 系统初始化失败
+2025-12-30 10:34:42,149 - __main__ - INFO - 系统启动 - 模式: both, 摄像头: 0
+2025-12-30 10:34:42,154 - integration.orchestrator - INFO - 系统协调器初始化 - 模式: both
+2025-12-30 10:34:42,172 - integration.orchestrator - INFO - 配置加载成功
+2025-12-30 10:34:42,175 - integration.orchestrator - ERROR - 初始化语音识别失败: 'type' object is not subscriptable
+2025-12-30 10:34:42,175 - integration.orchestrator - WARNING - 语音识别初始化失败
+2025-12-30 10:34:42,242 - core.product_recognition.detector - INFO - 使用特征检测器: orb
+2025-12-30 10:34:42,243 - core.product_recognition.detector - INFO - 使用特征匹配器: bf
+2025-12-30 10:34:42,243 - core.product_recognition.detector - INFO - 商品检测器初始化完成
+2025-12-30 10:34:42,539 - core.product_recognition.detector - INFO - 加载模板: book - 1000个特征点
+2025-12-30 10:34:42,650 - core.product_recognition.detector - INFO - 加载模板: cup - 1000个特征点
+2025-12-30 10:34:42,770 - core.product_recognition.detector - INFO - 加载模板: headphone - 1000个特征点
+2025-12-30 10:34:42,887 - core.product_recognition.detector - INFO - 加载模板: keyboard - 1000个特征点
+2025-12-30 10:34:43,006 - core.product_recognition.detector - INFO - 加载模板: phone - 1000个特征点
+2025-12-30 10:34:43,009 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\姘存澂.jpg
+2025-12-30 10:34:43,010 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\涔︽湰.jpg
+2025-12-30 10:34:43,014 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\鎵嬫満.jpg
+2025-12-30 10:34:43,016 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\鑰虫満.jpg
+2025-12-30 10:34:43,018 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\閿洏.jpg
+2025-12-30 10:34:43,019 - core.product_recognition.detector - INFO - 共加载 5 个商品模板
+2025-12-30 10:34:43,019 - integration.orchestrator - INFO - 加载了 5 个商品模板
+2025-12-30 10:34:43,227 - integration.orchestrator - ERROR - 无法打开摄像头
+2025-12-30 10:34:43,227 - integration.orchestrator - WARNING - 商品识别初始化失败
+2025-12-30 10:34:43,227 - __main__ - ERROR - 系统初始化失败
+2025-12-30 10:46:31,121 - __main__ - INFO - 系统启动 - 模式: both, 摄像头: 0
+2025-12-30 10:46:31,127 - integration.orchestrator - INFO - 系统协调器初始化 - 模式: both
+2025-12-30 10:46:31,147 - integration.orchestrator - INFO - 配置加载成功
+2025-12-30 10:46:31,150 - integration.orchestrator - ERROR - 初始化语音识别失败: 'type' object is not subscriptable
+2025-12-30 10:46:31,150 - integration.orchestrator - WARNING - 语音识别初始化失败
+2025-12-30 10:46:31,220 - core.product_recognition.detector - INFO - 使用特征检测器: orb
+2025-12-30 10:46:31,220 - core.product_recognition.detector - INFO - 使用特征匹配器: bf
+2025-12-30 10:46:31,220 - core.product_recognition.detector - INFO - 商品检测器初始化完成
+2025-12-30 10:46:31,550 - core.product_recognition.detector - INFO - 加载模板: book - 1000个特征点
+2025-12-30 10:46:31,662 - core.product_recognition.detector - INFO - 加载模板: cup - 1000个特征点
+2025-12-30 10:46:31,778 - core.product_recognition.detector - INFO - 加载模板: headphone - 1000个特征点
+2025-12-30 10:46:31,888 - core.product_recognition.detector - INFO - 加载模板: keyboard - 1000个特征点
+2025-12-30 10:46:32,012 - core.product_recognition.detector - INFO - 加载模板: phone - 1000个特征点
+2025-12-30 10:46:32,015 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\姘存澂.jpg
+2025-12-30 10:46:32,017 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\涔︽湰.jpg
+2025-12-30 10:46:32,019 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\鎵嬫満.jpg
+2025-12-30 10:46:32,022 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\鑰虫満.jpg
+2025-12-30 10:46:32,024 - core.product_recognition.detector - WARNING - 无法读取图像: data\images_material\閿洏.jpg
+2025-12-30 10:46:32,024 - core.product_recognition.detector - INFO - 共加载 5 个商品模板
+2025-12-30 10:46:32,025 - integration.orchestrator - INFO - 加载了 5 个商品模板
+2025-12-30 10:46:32,228 - integration.orchestrator - ERROR - 无法打开摄像头
+2025-12-30 10:46:32,228 - integration.orchestrator - WARNING - 商品识别初始化失败
+2025-12-30 10:46:32,228 - __main__ - ERROR - 系统初始化失败

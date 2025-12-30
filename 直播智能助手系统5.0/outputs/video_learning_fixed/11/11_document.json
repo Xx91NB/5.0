@@ -1,0 +1,703 @@
+{
+  "video_info": {
+    "filename": "11.mp4",
+    "video_name": "11",
+    "frame_count": 2252,
+    "fps": 30.0,
+    "width": 1450,
+    "height": 2560,
+    "duration": 75.06666666666666,
+    "codec": "875967080",
+    "file_size": 210662486
+  },
+  "processing_info": {
+    "processing_date": "2025-12-31 00:14:08",
+    "frames_extracted": 76,
+    "audio_extracted": true,
+    "analysis_performed": true
+  },
+  "frames": [
+    {
+      "index": 0,
+      "frame_number": 0,
+      "timestamp": 0.0,
+      "filename": "frame_000000_0.0s.jpg",
+      "size": 713978,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 1,
+      "frame_number": 30,
+      "timestamp": 1.0,
+      "filename": "frame_000001_1.0s.jpg",
+      "size": 808036,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 2,
+      "frame_number": 60,
+      "timestamp": 2.0,
+      "filename": "frame_000002_2.0s.jpg",
+      "size": 691863,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 3,
+      "frame_number": 90,
+      "timestamp": 3.0,
+      "filename": "frame_000003_3.0s.jpg",
+      "size": 767445,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 4,
+      "frame_number": 120,
+      "timestamp": 4.0,
+      "filename": "frame_000004_4.0s.jpg",
+      "size": 755753,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 5,
+      "frame_number": 150,
+      "timestamp": 5.0,
+      "filename": "frame_000005_5.0s.jpg",
+      "size": 729621,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 6,
+      "frame_number": 180,
+      "timestamp": 6.0,
+      "filename": "frame_000006_6.0s.jpg",
+      "size": 649100,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 7,
+      "frame_number": 210,
+      "timestamp": 7.0,
+      "filename": "frame_000007_7.0s.jpg",
+      "size": 755742,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 8,
+      "frame_number": 240,
+      "timestamp": 8.0,
+      "filename": "frame_000008_8.0s.jpg",
+      "size": 773471,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 9,
+      "frame_number": 270,
+      "timestamp": 9.0,
+      "filename": "frame_000009_9.0s.jpg",
+      "size": 736820,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 10,
+      "frame_number": 300,
+      "timestamp": 10.0,
+      "filename": "frame_000010_10.0s.jpg",
+      "size": 720344,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 11,
+      "frame_number": 330,
+      "timestamp": 11.0,
+      "filename": "frame_000011_11.0s.jpg",
+      "size": 789180,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 12,
+      "frame_number": 360,
+      "timestamp": 12.0,
+      "filename": "frame_000012_12.0s.jpg",
+      "size": 766255,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 13,
+      "frame_number": 390,
+      "timestamp": 13.0,
+      "filename": "frame_000013_13.0s.jpg",
+      "size": 734663,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 14,
+      "frame_number": 420,
+      "timestamp": 14.0,
+      "filename": "frame_000014_14.0s.jpg",
+      "size": 619179,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 15,
+      "frame_number": 450,
+      "timestamp": 15.0,
+      "filename": "frame_000015_15.0s.jpg",
+      "size": 411192,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 16,
+      "frame_number": 480,
+      "timestamp": 16.0,
+      "filename": "frame_000016_16.0s.jpg",
+      "size": 570968,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 17,
+      "frame_number": 510,
+      "timestamp": 17.0,
+      "filename": "frame_000017_17.0s.jpg",
+      "size": 602159,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 18,
+      "frame_number": 540,
+      "timestamp": 18.0,
+      "filename": "frame_000018_18.0s.jpg",
+      "size": 582565,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 19,
+      "frame_number": 570,
+      "timestamp": 19.0,
+      "filename": "frame_000019_19.0s.jpg",
+      "size": 580520,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 20,
+      "frame_number": 600,
+      "timestamp": 20.0,
+      "filename": "frame_000020_20.0s.jpg",
+      "size": 501359,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 21,
+      "frame_number": 630,
+      "timestamp": 21.0,
+      "filename": "frame_000021_21.0s.jpg",
+      "size": 543181,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 22,
+      "frame_number": 660,
+      "timestamp": 22.0,
+      "filename": "frame_000022_22.0s.jpg",
+      "size": 580302,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 23,
+      "frame_number": 690,
+      "timestamp": 23.0,
+      "filename": "frame_000023_23.0s.jpg",
+      "size": 532550,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 24,
+      "frame_number": 720,
+      "timestamp": 24.0,
+      "filename": "frame_000024_24.0s.jpg",
+      "size": 570278,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 25,
+      "frame_number": 750,
+      "timestamp": 25.0,
+      "filename": "frame_000025_25.0s.jpg",
+      "size": 605974,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 26,
+      "frame_number": 780,
+      "timestamp": 26.0,
+      "filename": "frame_000026_26.0s.jpg",
+      "size": 630440,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 27,
+      "frame_number": 810,
+      "timestamp": 27.0,
+      "filename": "frame_000027_27.0s.jpg",
+      "size": 691941,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 28,
+      "frame_number": 840,
+      "timestamp": 28.0,
+      "filename": "frame_000028_28.0s.jpg",
+      "size": 638400,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 29,
+      "frame_number": 870,
+      "timestamp": 29.0,
+      "filename": "frame_000029_29.0s.jpg",
+      "size": 531159,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 30,
+      "frame_number": 900,
+      "timestamp": 30.0,
+      "filename": "frame_000030_30.0s.jpg",
+      "size": 541078,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 31,
+      "frame_number": 930,
+      "timestamp": 31.0,
+      "filename": "frame_000031_31.0s.jpg",
+      "size": 410760,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 32,
+      "frame_number": 960,
+      "timestamp": 32.0,
+      "filename": "frame_000032_32.0s.jpg",
+      "size": 421130,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 33,
+      "frame_number": 990,
+      "timestamp": 33.0,
+      "filename": "frame_000033_33.0s.jpg",
+      "size": 449240,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 34,
+      "frame_number": 1020,
+      "timestamp": 34.0,
+      "filename": "frame_000034_34.0s.jpg",
+      "size": 559257,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 35,
+      "frame_number": 1050,
+      "timestamp": 35.0,
+      "filename": "frame_000035_35.0s.jpg",
+      "size": 570089,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 36,
+      "frame_number": 1080,
+      "timestamp": 36.0,
+      "filename": "frame_000036_36.0s.jpg",
+      "size": 591252,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 37,
+      "frame_number": 1110,
+      "timestamp": 37.0,
+      "filename": "frame_000037_37.0s.jpg",
+      "size": 556958,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 38,
+      "frame_number": 1140,
+      "timestamp": 38.0,
+      "filename": "frame_000038_38.0s.jpg",
+      "size": 693305,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 39,
+      "frame_number": 1170,
+      "timestamp": 39.0,
+      "filename": "frame_000039_39.0s.jpg",
+      "size": 712376,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 40,
+      "frame_number": 1200,
+      "timestamp": 40.0,
+      "filename": "frame_000040_40.0s.jpg",
+      "size": 706429,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 41,
+      "frame_number": 1230,
+      "timestamp": 41.0,
+      "filename": "frame_000041_41.0s.jpg",
+      "size": 732881,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 42,
+      "frame_number": 1260,
+      "timestamp": 42.0,
+      "filename": "frame_000042_42.0s.jpg",
+      "size": 724034,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 43,
+      "frame_number": 1290,
+      "timestamp": 43.0,
+      "filename": "frame_000043_43.0s.jpg",
+      "size": 736060,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 44,
+      "frame_number": 1320,
+      "timestamp": 44.0,
+      "filename": "frame_000044_44.0s.jpg",
+      "size": 741097,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 45,
+      "frame_number": 1350,
+      "timestamp": 45.0,
+      "filename": "frame_000045_45.0s.jpg",
+      "size": 717230,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 46,
+      "frame_number": 1380,
+      "timestamp": 46.0,
+      "filename": "frame_000046_46.0s.jpg",
+      "size": 733552,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 47,
+      "frame_number": 1410,
+      "timestamp": 47.0,
+      "filename": "frame_000047_47.0s.jpg",
+      "size": 761325,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 48,
+      "frame_number": 1440,
+      "timestamp": 48.0,
+      "filename": "frame_000048_48.0s.jpg",
+      "size": 742891,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 49,
+      "frame_number": 1470,
+      "timestamp": 49.0,
+      "filename": "frame_000049_49.0s.jpg",
+      "size": 753216,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 50,
+      "frame_number": 1500,
+      "timestamp": 50.0,
+      "filename": "frame_000050_50.0s.jpg",
+      "size": 698002,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 51,
+      "frame_number": 1530,
+      "timestamp": 51.0,
+      "filename": "frame_000051_51.0s.jpg",
+      "size": 745625,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 52,
+      "frame_number": 1560,
+      "timestamp": 52.0,
+      "filename": "frame_000052_52.0s.jpg",
+      "size": 737428,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 53,
+      "frame_number": 1590,
+      "timestamp": 53.0,
+      "filename": "frame_000053_53.0s.jpg",
+      "size": 743233,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 54,
+      "frame_number": 1620,
+      "timestamp": 54.0,
+      "filename": "frame_000054_54.0s.jpg",
+      "size": 725584,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 55,
+      "frame_number": 1650,
+      "timestamp": 55.0,
+      "filename": "frame_000055_55.0s.jpg",
+      "size": 699020,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 56,
+      "frame_number": 1680,
+      "timestamp": 56.0,
+      "filename": "frame_000056_56.0s.jpg",
+      "size": 730000,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 57,
+      "frame_number": 1710,
+      "timestamp": 57.0,
+      "filename": "frame_000057_57.0s.jpg",
+      "size": 735140,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 58,
+      "frame_number": 1740,
+      "timestamp": 58.0,
+      "filename": "frame_000058_58.0s.jpg",
+      "size": 710959,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 59,
+      "frame_number": 1770,
+      "timestamp": 59.0,
+      "filename": "frame_000059_59.0s.jpg",
+      "size": 731647,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 60,
+      "frame_number": 1800,
+      "timestamp": 60.0,
+      "filename": "frame_000060_60.0s.jpg",
+      "size": 719930,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 61,
+      "frame_number": 1830,
+      "timestamp": 61.0,
+      "filename": "frame_000061_61.0s.jpg",
+      "size": 738404,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 62,
+      "frame_number": 1860,
+      "timestamp": 62.0,
+      "filename": "frame_000062_62.0s.jpg",
+      "size": 732471,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 63,
+      "frame_number": 1890,
+      "timestamp": 63.0,
+      "filename": "frame_000063_63.0s.jpg",
+      "size": 731629,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 64,
+      "frame_number": 1920,
+      "timestamp": 64.0,
+      "filename": "frame_000064_64.0s.jpg",
+      "size": 732198,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 65,
+      "frame_number": 1950,
+      "timestamp": 65.0,
+      "filename": "frame_000065_65.0s.jpg",
+      "size": 710111,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 66,
+      "frame_number": 1980,
+      "timestamp": 66.0,
+      "filename": "frame_000066_66.0s.jpg",
+      "size": 735690,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 67,
+      "frame_number": 2010,
+      "timestamp": 67.0,
+      "filename": "frame_000067_67.0s.jpg",
+      "size": 736906,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 68,
+      "frame_number": 2040,
+      "timestamp": 68.0,
+      "filename": "frame_000068_68.0s.jpg",
+      "size": 735673,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 69,
+      "frame_number": 2070,
+      "timestamp": 69.0,
+      "filename": "frame_000069_69.0s.jpg",
+      "size": 738827,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 70,
+      "frame_number": 2100,
+      "timestamp": 70.0,
+      "filename": "frame_000070_70.0s.jpg",
+      "size": 707214,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 71,
+      "frame_number": 2130,
+      "timestamp": 71.0,
+      "filename": "frame_000071_71.0s.jpg",
+      "size": 732738,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 72,
+      "frame_number": 2160,
+      "timestamp": 72.0,
+      "filename": "frame_000072_72.0s.jpg",
+      "size": 736190,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 73,
+      "frame_number": 2190,
+      "timestamp": 73.0,
+      "filename": "frame_000073_73.0s.jpg",
+      "size": 733832,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 74,
+      "frame_number": 2220,
+      "timestamp": 74.0,
+      "filename": "frame_000074_74.0s.jpg",
+      "size": 726656,
+      "resolution": "1450x2560"
+    },
+    {
+      "index": 75,
+      "frame_number": 2250,
+      "timestamp": 75.0,
+      "filename": "frame_000075_75.0s.jpg",
+      "size": 709028,
+      "resolution": "1450x2560"
+    }
+  ],
+  "audio": {
+    "filename": "audio.wav",
+    "channels": 2,
+    "sample_width": 2,
+    "frame_rate": 44100,
+    "frames": 3310586,
+    "duration": 75.06997732426304
+  },
+  "frame_analysis": {
+    "sample_frames": [
+      {
+        "frame": "frame_000026_26.0s.jpg",
+        "timestamp": 26.0,
+        "width": 1450,
+        "height": 2560,
+        "avg_brightness": 113.56831896551724,
+        "brightness_std": 58.57266035474128,
+        "file_size": 630440
+      },
+      {
+        "frame": "frame_000041_41.0s.jpg",
+        "timestamp": 41.0,
+        "width": 1450,
+        "height": 2560,
+        "avg_brightness": 119.72806465517242,
+        "brightness_std": 60.07173020131382,
+        "file_size": 732881
+      },
+      {
+        "frame": "frame_000043_43.0s.jpg",
+        "timestamp": 43.0,
+        "width": 1450,
+        "height": 2560,
+        "avg_brightness": 120.17727586206897,
+        "brightness_std": 60.20787926184068,
+        "file_size": 736060
+      },
+      {
+        "frame": "frame_000062_62.0s.jpg",
+        "timestamp": 62.0,
+        "width": 1450,
+        "height": 2560,
+        "avg_brightness": 115.02696955818965,
+        "brightness_std": 59.11145755786196,
+        "file_size": 732471
+      },
+      {
+        "frame": "frame_000060_60.0s.jpg",
+        "timestamp": 60.0,
+        "width": 1450,
+        "height": 2560,
+        "avg_brightness": 114.44620150862069,
+        "brightness_std": 59.544523267857834,
+        "file_size": 719930
+      }
+    ]
+  },
+  "audio_analysis": {
+    "duration": 75.06997732426304,
+    "channels": 2,
+    "sample_rate": 44100,
+    "max_amplitude": 0.0,
+    "mean_amplitude": 0.0,
+    "rms": 0.0,
+    "zero_crossing_rate": 0.0,
+    "note": "简单音频分析（如需更详细分析请安装librosa）"
+  },
+  "directory_structure": {
+    "video_file": "data/videos\\11.mp4",
+    "frames_directory": "outputs/video_learning_fixed\\11\\frames",
+    "audio_directory": "outputs/video_learning_fixed\\11\\audio",
+    "analysis_directory": "outputs/video_learning_fixed\\11\\analysis",
+    "documentation_file": "outputs/video_learning_fixed\\11\\11_document.json"
+  }
+}

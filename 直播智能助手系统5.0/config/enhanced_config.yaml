@@ -1,0 +1,56 @@
+# 多模态增强版系统配置
+
+system:
+  name: "多模态直播助手系统"
+  version: "2.0"
+  mode: "realtime"  # realtime, train, analyze
+  debug_mode: false
+  auto_save: true
+  auto_save_interval: 300
+
+video:
+  camera_id: 0
+  resolution: [1280, 720]
+  fps: 30
+  buffer_size: 30
+
+audio:
+  device_id: 0
+  sample_rate: 16000
+  chunk_size: 1024
+  voice_activity_detection: true
+
+matching:
+  min_confidence: 0.6
+  fusion_weight: 0.6
+  visual_weight: 0.6
+  audio_weight: 0.4
+  
+  # 特征提取
+  nfeatures: 1000
+  scaleFactor: 1.2
+  nlevels: 8
+
+video_processing:
+  keyframe_interval: 1.0
+  min_scene_change: 0.3
+  max_frames_per_video: 1000
+  resolution: [640, 480]
+
+audio_processing:
+  extract_audio: true
+  sample_rate: 16000
+  speech_recognition: true
+
+feature_extraction:
+  visual: true
+  audio: true
+  text: true
+
+output:
+  directory: "outputs/enhanced"
+  save_detections: true
+  save_csv: true
+  format: "txt"
+  save_frames: true
+  save_features: true

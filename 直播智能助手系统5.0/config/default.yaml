@@ -1,0 +1,316 @@
+# 直播智能助手系统 5.0 - 主配置文件
+
+# 系统基本信息
+system:
+  name: "直播智能助手系统"
+  version: "5.0"
+  author: "智能助手团队"
+  description: "集语音识别和商品识别于一体的直播助手"
+  
+  # 运行模式
+  modes:
+    - voice
+    - product
+    - both
+    - screen
+    - test
+    
+  default_mode: "both"
+  debug_mode: false
+  auto_save: true
+  auto_save_interval: 300  # 秒
+  
+  # 性能设置
+  performance:
+    max_fps: 30
+    frame_cache_size: 100
+    enable_async: true
+    num_threads: 4
+
+# 路径配置
+paths:
+  root: "."
+  data: "./data"
+  config: "./config"
+  logs: "./logs"
+  outputs: "./outputs"
+  
+  # 数据子目录
+  templates:
+    images: "./data/images_material"
+    learned: "./data/learned_samples"
+    voice_models: "./data/voice_models"
+    
+  # 输出子目录
+  outputs:
+    screenshots: "./outputs/screenshots"
+    matches: "./outputs/matches"
+    recordings: "./outputs/recordings"
+    reports: "./outputs/reports"
+    logs: "./outputs/logs"
+
+# 语音识别配置
+voice_recognition:
+  # Vosk模型配置
+  model:
+    path: "data/voice_models/vosk-model-small-cn-0.22"
+    language: "zh-CN"
+    sample_rate: 16000
+    
+  # 音频输入配置
+  audio:
+    device_index: null  # null表示自动选择
+    channels: 1
+    chunk_size: 4096
+    format: "int16"
+    
+  # 关键词配置
+  keywords:
+    primary:
+      - "添加商品"
+      - "识别商品"
+      - "什么商品"
+      
+    secondary:
+      - "拍照"
+      - "截图"
+      - "上架"
+      - "上链接"
+      - "一百八"
+      
+    system:
+      - "停止"
+      - "退出"
+      - "帮助"
+      - "暂停"
+      - "继续"
+      
+  # 识别参数
+  recognition:
+    sensitivity: 0.8
+    confidence_threshold: 0.5
+    max_alternatives: 3
+    command_cooldown: 2.0  # 命令冷却时间（秒）
+    
+  # 音频处理
+  processing:
+    noise_reduction: true
+    voice_activity_detection: true
+    silence_threshold: 500
+    max_silence_duration: 2.0
+
+# 商品识别配置
+product_recognition:
+  # 检测器配置
+  detector:
+    method: "orb"  # orb, sift, brisk, akaze
+    nfeatures: 1000
+    scale_factor: 1.2
+    nlevels: 8
+    
+  # 匹配器配置
+  matcher:
+    type: "bf"  # bf, flann
+    norm_type: "hamming"
+    cross_check: true
+    
+  # 模板管理
+  templates:
+    min_matches: 10
+    match_ratio: 0.75
+    max_templates: 100
+    auto_update: true
+    
+  # 摄像头配置
+  camera:
+    default_id: 0
+    resolution: [1280, 720]
+    fps: 30
+    auto_exposure: true
+    auto_focus: true
+    
+  # 图像处理
+  processing:
+    resize: [640, 480]
+    denoise: true
+    enhance_contrast: true
+    adaptive_threshold: false
+
+# 屏幕捕获配置
+screen_capture:
+  # 捕获方法
+  method: "mss"  # mss, pyautogui, dxcam
+  monitor: 1  # 显示器编号
+  
+  # 区域设置
+  region:
+    x: 0
+    y: 0
+    width: 1920
+    height: 1080
+    full_screen: false
+    
+  # 捕获参数
+  capture:
+    fps: 10
+    show_cursor: false
+    show_region: true
+
+# 自动化操作配置
+automation:
+  # 鼠标操作
+  mouse:
+    speed: 0.5  # 移动速度（0-1）
+    acceleration: true
+    fail_safe: true
+    
+  # 点击配置
+  click:
+    delay: 0.1  # 点击间隔（秒）
+    retry_times: 3
+    retry_delay: 0.5
+    
+  # 键盘配置
+  keyboard:
+    delay: 0.01
+    max_key_combinations: 3
+
+# 集成配置
+integration:
+  # 事件系统
+  events:
+    queue_size: 100
+    timeout: 5.0
+    retry_times: 3
+    
+  # 协调器
+  orchestrator:
+    sync_interval: 1.0
+    max_parallel_tasks: 3
+    
+  # 触发器
+  triggers:
+    voice_command: ["execute", "log", "notify"]
+    product_detected: ["log", "save", "notify"]
+    screenshot_saved: ["log", "upload"]
+    
+  # WebHook配置
+  webhook:
+    enabled: false
+    url: "http://localhost:8080/webhook"
+    secret: ""
+    events: ["voice_command", "product_detected"]
+
+# 用户界面配置
+ui:
+  # 外观
+  theme: "dark"  # dark, light, system
+  language: "zh_CN"
+  font_size: 12
+  
+  # 显示选项
+  display:
+    show_fps: true
+    show_confidence: true
+    show_debug_info: false
+    show_match_points: true
+    show_detection_boxes: true
+    
+  # 窗口设置
+  window:
+    width: 1280
+    height: 720
+    fullscreen: false
+    always_on_top: false
+    resizeable: true
+    
+  # 快捷键配置
+  hotkeys:
+    quit: "q"
+    screenshot: "s"
+    learn: "l"
+    pause: "p"
+    help: "h"
+    mode_voice: "1"
+    mode_product: "2"
+    mode_both: "3"
+
+# 日志配置
+logging:
+  # 日志级别
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  
+  # 输出目标
+  console: true
+  file: true
+  max_file_size_mb: 10
+  backup_count: 5
+  
+  # 格式
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  date_format: "%Y-%m-%d %H:%M:%S"
+  
+  # 日志文件
+  files:
+    system: "./logs/system.log"
+    voice: "./logs/voice.log"
+    product: "./logs/product.log"
+    error: "./logs/error.log"
+
+# 网络配置
+network:
+  # HTTP服务器
+  http:
+    enabled: false
+    host: "127.0.0.1"
+    port: 8080
+    api_key: ""
+    
+  # WebSocket服务器
+  websocket:
+    enabled: false
+    host: "127.0.0.1"
+    port: 8081
+    
+  # 代理设置
+  proxy:
+    enabled: false
+    http: ""
+    https: ""
+    
+  # 上传配置
+  upload:
+    enabled: false
+    endpoint: ""
+    api_key: ""
+
+# 备份配置
+backup:
+  enabled: true
+  interval_hours: 24
+  max_backups: 30
+  compress: true
+  
+  # 备份内容
+  include:
+    - config
+    - data/images_material
+    - data/learned_samples
+    
+  # 排除内容
+  exclude:
+    - data/temp
+    - logs
+    - outputs
+
+# 更新配置
+update:
+  check_on_startup: true
+  auto_download: false
+  backup_before_update: true
+  
+  # 更新源
+  source:
+    type: "github"  # github, gitlab, custom
+    repo: "user/repo"
+    branch: "main"

@@ -1,0 +1,52 @@
+# video_config.yaml
+# 视频处理系统配置
+
+video_settings:
+  # 视频目录
+  input_directory: "data/videos"
+  
+  # 输出目录
+  output_directory: "outputs/video_learning"
+  
+  # 帧提取设置
+  frame_extraction:
+    interval: 1.0  # 提取间隔（秒）
+    format: "jpg"   # 图片格式
+    quality: 90     # 图片质量（1-100）
+    
+  # 音频提取设置
+  audio_extraction:
+    enabled: true
+    format: "wav"
+    sample_rate: 16000
+    channels: 1
+    
+  # 分析设置
+  analysis:
+    frame_sample_size: 10     # 帧分析样本数
+    audio_analysis: true      # 是否分析音频特征
+    generate_thumbnails: true # 是否生成缩略图
+    
+  # 文档设置
+  documentation:
+    format: "json"           # 文档格式
+    include_metadata: true   # 包含元数据
+    include_analysis: true   # 包含分析结果
+    
+  # 学习数据库
+  learning_database:
+    enabled: true
+    auto_categorize: true
+    build_index: true
+    
+  # 性能设置
+  performance:
+    max_workers: 4          # 最大工作线程数
+    batch_size: 1           # 批处理大小
+    memory_limit_mb: 1024   # 内存限制（MB）
+    
+  # 高级设置
+  advanced:
+    use_gpu: false          # 使用GPU加速
+    enable_cache: true      # 启用缓存
+    cleanup_temp: true      # 清理临时文件

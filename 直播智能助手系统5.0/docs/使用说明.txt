@@ -1,0 +1,132 @@
+直播智能助手系统 5.0 - 使用说明
+
+========== 系统概述 ==========
+本系统集成了语音识别（Vosk）和商品识别（OpenCV）功能，支持：
+1. 实时商品检测和识别
+2. 语音控制操作
+3. 多模态匹配（画面+语音）
+4. 自动生成检测报告和txt文件
+
+========== 快速开始 ==========
+
+【第一步：安装】
+1. 运行 scripts/install.bat（Windows）
+2. 或手动执行：pip install -r requirements.txt
+3. 下载语音模型到 data/voice_models/vosk-model-small-cn-0.22
+
+【第二步：运行】
+方法1: python main.py --mode both
+方法2: python run.py（交互式菜单）
+方法3: 双击 launch.bat（Windows）
+
+========== 核心功能 ==========
+
+1. 商品识别模式
+   - 实时摄像头商品检测
+   - 匹配商品库中的模板
+   - 自动保存检测结果到txt文件
+   - 输出位置：outputs/products/*.txt
+
+2. 语音控制模式
+   - 支持中文语音命令
+   - 关键词：添加商品、识别商品、拍照、停止
+   - 语音识别结果保存到 outputs/voice_commands/
+
+3. 多模态模式（增强版）
+   - 同时分析画面和语音
+   - 从回放视频学习商品特征
+   - 提高识别准确率
+   - 运行：python enhanced_main.py
+
+4. 数据输出
+   - TXT文件：详细检测记录
+   - CSV文件：结构化数据
+   - JSON文件：完整检测结果
+   - 图像文件：截图和匹配结果
+
+========== 文件说明 ==========
+
+【输入文件】
+1. 商品模板：data/images_material/*.jpg
+2. 语音模型：data/voice_models/vosk-model-small-cn-0.22
+3. 回放视频：videos/training/*.mp4（多模态学习用）
+
+【输出文件】
+1. 商品检测结果：outputs/products/*.txt
+2. 统一记录：outputs/products.txt
+3. CSV数据：outputs/products.csv
+4. 截图：outputs/screenshots/*.jpg
+5. 匹配结果：outputs/matches/*.jpg + *.json
+6. 语音记录：outputs/voice_commands/*.txt
+7. 系统报告：outputs/reports/*.txt
+
+【配置文件】
+1. 主配置：config/default.yaml
+2. 语音配置：config/voice_config.ini
+3. 商品识别配置：config/product_config.ini
+4. 校准配置：config/calibration.yaml
+
+========== 命令行参数 ==========
+
+python main.py [参数]
+
+--mode      运行模式：voice, product, both, screen, test（默认：both）
+--camera    摄像头ID（默认：0）
+--config    配置文件路径（默认：config/default.yaml）
+--duration  运行时长（秒）
+--debug     调试模式
+--no-gui    禁用GUI显示
+--log-level 日志级别：DEBUG, INFO, WARNING, ERROR（默认：INFO）
+
+示例：
+python main.py --mode both --camera 0 --debug
+python main.py --mode product --duration 60
+python enhanced_main.py --mode realtime
+
+========== 商品检测输出示例 ==========
+
+【TXT文件内容】
+==================================================
+商品检测结果
+==================================================
+
+商品ID: 手机
+商品名称: 智能手机
+检测时间: 2024-01-15 14:30:25
+置信度: 0.8523
+匹配特征点: 156
+处理时间: 0.042秒
+平均匹配距离: 32.15
+模板特征点数: 845
+模板文件: data/images_material/手机.jpg
+
+==================================================
+
+【CSV文件列】
+timestamp, product_id, product_name, confidence, match_count, processing_time, mode, source, frame_count
+
+========== 故障排除 ==========
+
+1. 摄像头无法打开
+   - 检查摄像头ID（--camera 参数）
+   - 检查摄像头是否被其他程序占用
+   - 尝试不同的摄像头ID（0, 1, 2...）
+
+2. 语音识别失败
+   - 检查麦克风权限
+   - 确认语音模型已下载：data/voice_models/vosk-model-small-cn-0.22
+   - 调整语音灵敏度：修改 config/voice_config.ini
+
+3. 商品识别不准
+   - 增加商品模板数量：data/images_material/
+   - 调整匹配阈值：config/product_config.ini
+   - 确保光线充足，商品清晰
+
+4. 依赖安装失败
+   - 使用管理员权限运行安装脚本
+   - 尝试：pip install --user -r requirements.txt
+   - 手动安装OpenCV：pip install opencv-python
+
+========== 联系方式 ==========
+如有问题，请检查日志文件：logs/system.log
+或查看 outputs/ 目录下的错误报告

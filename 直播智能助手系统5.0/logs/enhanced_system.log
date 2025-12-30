@@ -1,0 +1,38 @@
+2025-12-30 08:38:38,070 - enhanced_orchestrator - INFO - 增强版协调器初始化完成
+2025-12-30 08:38:38,071 - __main__ - ERROR - 系统运行出错: local variable 'templates_path' referenced before assignment
+Traceback (most recent call last):
+  File "enhanced_main.py", line 365, in main
+    return realtime_mode(args)
+  File "enhanced_main.py", line 141, in realtime_mode
+    orchestrator.load_templates(templates_path)
+UnboundLocalError: local variable 'templates_path' referenced before assignment
+2025-12-30 10:17:25,722 - enhanced_orchestrator - INFO - 增强版协调器初始化完成
+2025-12-30 10:17:25,724 - __main__ - ERROR - 系统运行出错: local variable 'templates_path' referenced before assignment
+Traceback (most recent call last):
+  File "enhanced_main.py", line 365, in main
+    return realtime_mode(args)
+  File "enhanced_main.py", line 141, in realtime_mode
+    orchestrator.load_templates(templates_path)
+UnboundLocalError: local variable 'templates_path' referenced before assignment
+2025-12-30 10:23:09,804 - enhanced_orchestrator - INFO - 增强版协调器初始化完成
+2025-12-30 10:23:09,804 - __main__ - ERROR - 系统运行出错: local variable 'templates_path' referenced before assignment
+Traceback (most recent call last):
+  File "enhanced_main.py", line 365, in main
+    return realtime_mode(args)
+  File "enhanced_main.py", line 141, in realtime_mode
+    orchestrator.load_templates(templates_path)
+UnboundLocalError: local variable 'templates_path' referenced before assignment
+2025-12-30 10:26:32,229 - __main__ - ERROR - 系统运行出错: name 'EnhancedOrchestrator' is not defined
+Traceback (most recent call last):
+  File "C:\Users\A\Desktop\直播智能助手系统5.0\enhanced_main.py", line 368, in main
+    return realtime_mode(args)
+  File "C:\Users\A\Desktop\直播智能助手系统5.0\enhanced_main.py", line 138, in realtime_mode
+    orchestrator = EnhancedOrchestrator()
+NameError: name 'EnhancedOrchestrator' is not defined
+2025-12-30 10:28:52,341 - __main__ - ERROR - 系统运行出错: name 'EnhancedOrchestrator' is not defined
+Traceback (most recent call last):
+  File "enhanced_main.py", line 368, in main
+    return realtime_mode(args)
+  File "enhanced_main.py", line 138, in realtime_mode
+    orchestrator = EnhancedOrchestrator()
+NameError: name 'EnhancedOrchestrator' is not defined
